@@ -1,5 +1,4 @@
-### Gabriel Sandre | Desenvolvedor Back-end
-
+### Gabriel Sandre | Desenvolvedor full stack
 Construo APIs e sistemas web em **Java (Spring Boot)**, **C#/.NET** e **Python**, com testes automatizados e um README que explica cada decisão.
 O que mais me interessa no back-end é regra de negócio difícil: concorrência, consistência, fila, banco de dados.
 
