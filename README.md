@@ -5,7 +5,7 @@ O que mais me interessa no back-end é regra de negócio difícil: concorrência
 
 Fora do código, trabalho na área de compras de uma empresa de engenharia, com cotação, pedido e nota fiscal no TOTVS Protheus. Muita ideia que vira projeto aqui sai de lá.
 
-**Aberto a vagas de back-end** (estágio ou júnior) no Rio de Janeiro, híbrido ou remoto.
+**Aberto a vagas dev e dados** (estágio ou júnior) no Rio de Janeiro, presencial,híbrido ou remoto.
 
 ---
 
