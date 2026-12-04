@@ -1,13 +1,11 @@
-### Oi, eu sou o Gabriel 👋
+### Gabriel Sandre | Desenvolvedor Back-end
 
-Estudante de **Análise e Desenvolvimento de Sistemas** no Instituto Infnet (conclusão prevista para jul/2028)
-e técnico em informática. Estou construindo minha carreira em **desenvolvimento back-end** — hoje estudo
-**Java** e **C#/.NET** na faculdade e uso **Python** nos projetos pessoais.
+Construo APIs e sistemas web em **Java (Spring Boot)**, **C#/.NET** e **Python**, com testes automatizados e um README que explica cada decisão.
+O que mais me interessa no back-end é regra de negócio difícil: concorrência, consistência, fila, banco de dados.
 
-Trabalho como jovem aprendiz na área de compras de uma empresa de engenharia: cotação com fornecedores,
-pedidos e notas fiscais no TOTVS Protheus. É de lá que vem boa parte das ideias que viram código aqui.
+Fora do código, trabalho na área de compras de uma empresa de engenharia, com cotação, pedido e nota fiscal no TOTVS Protheus. Muita ideia que vira projeto aqui sai de lá.
 
-**Procuro estágio ou vaga júnior em desenvolvimento back-end** (Rio de Janeiro, presencial, híbrido ou remoto).
+**Aberto a vagas de back-end** (estágio ou júnior) no Rio de Janeiro, híbrido ou remoto.
 
 ---
 
@@ -15,21 +13,21 @@ pedidos e notas fiscais no TOTVS Protheus. É de lá que vem boa parte das ideia
 
 | Projeto | O que mostra | Stack |
 |---|---|---|
-| [**helpdesk-aspnet-mvc**](https://github.com/Gabriel-Sandre/helpdesk-aspnet-mvc) | Sistema de chamados com três perfis de acesso, senha com PBKDF2 + salt, painel de indicadores e testes de integração | C# · ASP.NET Core MVC · EF Core · SQLite/SQL Server · xUnit |
-| [**askdoc-api**](https://github.com/Gabriel-Sandre/askdoc-api) | API de perguntas sobre documentos (RAG) com busca híbrida, citações verificáveis e Docker | Python · FastAPI · PostgreSQL/pgvector · pytest |
-| [**projetos-python**](https://github.com/Gabriel-Sandre/projetos-python) | Três apps em Python: monitor de segurança de logs SSH, controle de gastos e pomodoro | Python · Flask · SQLite · pytest |
-| [**formacao-infnet**](https://github.com/Gabriel-Sandre/formacao-infnet) | Trabalhos da faculdade, com código e relatórios | Java · C# |
+| [**ingressa**](https://github.com/Gabriel-Sandre/ingressa) | Venda de ingressos em três versões, da API simples até fila virtual, Outbox e teste de carga. Com 200 compras simultâneas para 10 lugares, o método ingênuo aceitou as 200 e o `UPDATE` atômico aceitou exatamente 10 | C# · .NET 10 · PostgreSQL · Redis · RabbitMQ · k6 · OpenTelemetry |
+| [**askdoc-api**](https://github.com/Gabriel-Sandre/askdoc-api) | API de perguntas sobre documentos (RAG) com busca híbrida e citação do trecho exato de cada resposta | Python · FastAPI · PostgreSQL/pgvector · Docker · pytest |
+| [**projeto-bloco-tp5**](https://github.com/Gabriel-Sandre/projeto-bloco-tp5) | API de gestão de programas de estágio com quatro perfis de acesso, regras de negócio e 23 testes | Java · Spring Boot · JUnit 5 · Maven |
+| [**helpdesk-aspnet-mvc**](https://github.com/Gabriel-Sandre/helpdesk-aspnet-mvc) | Sistema de chamados com três perfis de acesso, senha com PBKDF2 + salt, painel de indicadores e CI | C# · ASP.NET Core MVC · EF Core · SQL Server · xUnit |
+| [**projetos-python**](https://github.com/Gabriel-Sandre/projetos-python) | Monitor de segurança de logs SSH, controle de gastos e pomodoro | Python · Flask · SQLite · pytest |
 
-#### Com o que trabalho
+#### Também mexo com dados
 
-`Java` `C#` `.NET` `ASP.NET Core` `Entity Framework Core` `Python` `FastAPI` `Flask`
-`SQL` `SQL Server` `PostgreSQL` `SQLite` `Git` `GitHub Actions` `Docker` `xUnit` `pytest` `Linux`
+[**portfolio-powerbi-energia**](https://github.com/Gabriel-Sandre/portfolio-powerbi-energia): pipeline em Python + SQL Server com carga incremental e idempotente, e painéis em cima dos dados tratados.
 
-#### Estudando agora
+#### Stack
 
-- Programação orientada a objetos em Java (herança, polimorfismo, interfaces)
-- Testes automatizados e CI nos meus projetos
+`Java` `Spring Boot` `C#` `.NET` `ASP.NET Core` `Entity Framework Core` `Python` `FastAPI` `Flask`
+`PostgreSQL` `SQL Server` `SQLite` `Redis` `RabbitMQ` `Docker` `GitHub Actions` `JUnit` `xUnit` `pytest` `Git` `Linux`
 
 ---
 
-📫 [LinkedIn](https://www.linkedin.com/in/sandregabriel/)
+[LinkedIn](https://www.linkedin.com/in/sandregabriel/)
